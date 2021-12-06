@@ -1,0 +1,1 @@
+![](https://github.com/cra88y/infininote/blob/main/info/schema.png)
