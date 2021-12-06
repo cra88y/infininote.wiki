@@ -13,7 +13,7 @@
   * Browse previous notes
   * Delete previous notes
 
-* Collection
+* Collections
   * Feature restricted to logged in users
   * Create a new collection to categorize user's notes
   * Edit name or notes a collection contains
