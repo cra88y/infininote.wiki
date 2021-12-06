@@ -1,4 +1,5 @@
 * Hosted on Heroku
+  * Site is accessible through live Heroku link
 * Create account, log in, demo user
   * Users may sign up to create an account.
   * Existing users can log in.
